@@ -16,7 +16,7 @@ Starting seed capital **$150,000 USD**. Target retail price range **$179–$449*
 | Ultralight 2P Tent | $449 | $157 | 65.0% |
 | Ultralight Shell Layer | $379 | $114 | 69.9% |
 | Dyneema Stuff-Sack Pack 30L | $179 | $54 | 69.8% |
-| **Blended (mix 25%, 45%, 30%)** | **$336** | **$107** | **68.3%** |
+| **Blended (mix 25%, 45%, 30%)** | **$336.50** | **$106.75** | **68.3%** |
 
 Landed COGS includes FOB, freight and duty at current rates. Gross margins sit inside the 65–75% DTC band by design: the hero shell carries the brand, the mid-layer and accessory SKUs carry the margin.
 
@@ -31,7 +31,9 @@ Landed COGS includes FOB, freight and duty at current rates. Gross margins sit i
 | Operating buffer / contingency | $39,300 | 26.2% |
 | **Total** | **$150,000** | **100.0%** |
 
-Initial inventory is 400 units across the 3 hero SKUs at MOQ (100 × Ultralight 2P Tent, 180 × Ultralight Shell Layer, 120 × Dyneema Stuff-Sack Pack 30L), at blended landed COGS of $107 — $42,700 in total. Paid acquisition in Part B is the Q1 marketing spend; Q2–Q4 marketing is funded from revenue in Part C.
+Shares are rounded to one decimal (half-up); the displayed shares may total 99.9–100.1% — the dollar amounts sum exactly to $150,000.
+
+Initial inventory is 400 units across the 3 hero SKUs at MOQ (100 × Ultralight 2P Tent, 180 × Ultralight Shell Layer, 120 × Dyneema Stuff-Sack Pack 30L), at blended landed COGS of $106.75 — $42,700 in total. Paid acquisition in Part B is the Q1 marketing spend; Q2–Q4 marketing is funded from revenue in Part C.
 
 ## PART C — Q1–Q4 P&L & CASH
 
