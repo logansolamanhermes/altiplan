@@ -1,31 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
-<rect width="1600" height="1100" fill="#EFECE6"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#1B4332">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
-<path d="M650 120 L760 120 L800 90 L840 120 L950 120 L1040 190 L990 260 L950 240 L950 420 L650 420 L650 240 L610 260 L560 190 Z" fill="none" stroke="#141414" stroke-width="2"/>
-<text x="800" y="470" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="middle" font-weight="400">GARMENT — ALTIPLAN SHELL</text>
-<line x1="700" y1="180" x2="420" y2="540" stroke="#141414" stroke-width="1" stroke-dasharray="4 4"/>
-<line x1="800" y1="420" x2="800" y2="540" stroke="#141414" stroke-width="1" stroke-dasharray="4 4"/>
-<line x1="920" y1="400" x2="1180" y2="540" stroke="#141414" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="64" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">(A) DYNEEMA STUFF-SACK LABEL — 60 × 40 MM</text>
-<rect x="64" y="600" width="440" height="180" fill="#141414"/>
-<circle cx="104" cy="640" r="17" fill="none" stroke="#EFECE6" stroke-width="2"/><circle cx="104" cy="640" r="11" fill="none" stroke="#EFECE6" stroke-width="2"/><circle cx="104" cy="640" r="5" fill="none" stroke="#EFECE6" stroke-width="2"/><circle cx="104" cy="640" r="2" fill="#1B4332"/>
-<text x="146" y="672" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-0.9" font-weight="700" fill="#EFECE6">ALTIPLAN®</text>
-<text x="64" y="740" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#EFECE6">ELEVATION.</text>
-<text x="64" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">BAR-TACK, 6 STITCHES · CENTRED ±1 MM</text>
-<text x="580" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">(B) TAGLESS / TRANSFER</text>
-<rect x="580" y="600" width="440" height="180" fill="#FBFAF6" stroke="#141414" stroke-width="1"/>
-<text x="600" y="640" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#141414">WASH COLD. DO NOT COMPROMISE THE GRAM.</text>
-<text x="600" y="672" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#141414">ELEVATION IS THE MEASURE.</text>
-<text x="600" y="704" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#141414">320 G. DYNEEMA. TAPED SEAMS.</text>
-<text x="600" y="736" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#141414">MADE FOR THE CAMP, NOT THE LOBBY.</text>
-<text x="580" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">6 PT MONO · +4% · 30 MM BELOW COLLAR SEAM · 4 LINES MAX.</text>
-<text x="1096" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">(C) HEM TAB — 12 × 12 MM</text>
-<rect x="1096" y="600" width="180" height="180" fill="#1B4332"/>
-<circle cx="1186" cy="690" r="36" fill="none" stroke="#EFECE6" stroke-width="4"/><circle cx="1186" cy="690" r="23" fill="none" stroke="#EFECE6" stroke-width="4"/><circle cx="1186" cy="690" r="12" fill="none" stroke="#EFECE6" stroke-width="4"/><circle cx="1186" cy="690" r="4" fill="#1B4332"/>
-<text x="1096" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">ACCENT GROUND · 6 MM GROUND PORTAL</text>
-<text x="1096" y="850" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">BOTTOM LEFT HEM · 25 MM FROM SIDE SEAM</text>
-<line x1="64" y1="900" x2="1536" y2="900" stroke="#141414" stroke-width="1"/>
-<text x="64" y="940" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">STITCH: 12 PER INCH · FLATLOCK AT SEAMS · BARTACK INDICATED BY HAIRLINES</text>
-<text x="64" y="970" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">QUALITY GATE: LABEL CENTRED ±1 MM · HEM PORTAL STRAIGHT, NOT SKEWED · NO THREAD TAIL</text>
-<text x="64" y="1040" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">CARE: WASH COLD · LINE DRY · NO SOFTENER</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#EFECE6"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#1B4332" text-anchor="start" font-weight="600">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<line x1="64" y1="72" x2="1536" y2="72" stroke="#1B4332" stroke-width="2"/>
+<text x="64" y="130" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">GARMENT — ALTIPLAN SHELL</text>
+<rect x="300" y="220" width="440" height="400" fill="#141414" stroke="#141414" stroke-width="2"/>
+<rect x="310" y="230" width="420" height="380" fill="none" stroke="#141414" stroke-width="1"/>
+<text x="520" y="470" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="40" letter-spacing="1.5" fill="#EFECE6" text-anchor="middle" font-weight="800">ALTIPLAN®</text>
+<rect x="860" y="220" width="620" height="110" fill="#EFECE6" stroke="#141414" stroke-width="2"/>
+<rect x="870" y="230" width="600" height="90" fill="none" stroke="#141414" stroke-width="1"/>
+<text x="900" y="268" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">(A) DYNEEMA STUFF-SACK LABEL — 60 × 40 MM</text>
+<text x="900" y="302" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">SEWN · HEAT-SET · NEVER A STICKER</text>
+<line x1="740" y1="275" x2="860" y2="275" stroke="#1B4332" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="740" cy="275" r="5" fill="#1B4332"/>
+<rect x="860" y="360" width="620" height="110" fill="#EFECE6" stroke="#141414" stroke-width="2"/>
+<rect x="870" y="370" width="600" height="90" fill="none" stroke="#141414" stroke-width="1"/>
+<text x="900" y="408" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">(B) TAGLESS / TRANSFER</text>
+<text x="900" y="442" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">SEWN · HEAT-SET · NEVER A STICKER</text>
+<line x1="740" y1="415" x2="860" y2="415" stroke="#1B4332" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="740" cy="415" r="5" fill="#1B4332"/>
+<rect x="860" y="500" width="620" height="110" fill="#EFECE6" stroke="#141414" stroke-width="2"/>
+<rect x="870" y="510" width="600" height="90" fill="none" stroke="#141414" stroke-width="1"/>
+<text x="900" y="548" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">(C) HEM TAB — 12 × 12 MM</text>
+<text x="900" y="582" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">SEWN · HEAT-SET · NEVER A STICKER</text>
+<line x1="740" y1="555" x2="860" y2="555" stroke="#1B4332" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="740" cy="555" r="5" fill="#1B4332"/>
 </svg>

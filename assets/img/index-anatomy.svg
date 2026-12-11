@@ -1,22 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img">
-<rect width="1600" height="520" fill="#EFECE6"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#1B4332">FIG 03.1 — BROADCAST INDEX BAR · ANATOMY</text>
-<line x1="300" y1="130" x2="300" y2="202" stroke="#1B4332" stroke-width="3"/>
-<line x1="1180" y1="130" x2="1180" y2="202" stroke="#1B4332" stroke-width="3"/>
-<line x1="300" y1="166" x2="1180" y2="166" stroke="#141414" stroke-width="1"/>
-<text x="740" y="190" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" letter-spacing="7" fill="#141414" text-anchor="middle">ELEVATION</text>
-<text x="300" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1B4332" text-anchor="middle" font-weight="400">2 PT</text>
-<text x="1180" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1B4332" text-anchor="middle" font-weight="400">2 PT</text>
-<text x="740" y="110" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="middle" font-weight="400">CAP-HEIGHT + 20%</text>
-<line x1="312" y1="230" x2="480" y2="230" stroke="#1B4332" stroke-width="1.5"/>
-<text x="396" y="258" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1B4332" text-anchor="middle" font-weight="400">0.5X MIN PADDING</text>
-<rect x="64" y="310" width="1472" height="64" fill="none" stroke="#141414" stroke-width="1"/>
-<line x1="96" y1="326" x2="96" y2="358" stroke="#1B4332" stroke-width="3"/><line x1="1504" y1="326" x2="1504" y2="358" stroke="#1B4332" stroke-width="3"/>
-<text x="800" y="355" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" letter-spacing="5" fill="#141414" text-anchor="middle">| 5,200 M · −12°C · CLEAR |</text>
-<text x="64" y="400" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">CORRECT — ONE MEASUREMENT PER CLAIM</text>
-<rect x="64" y="424" width="1472" height="64" fill="none" stroke="#9A978D" stroke-width="1"/>
-<line x1="96" y1="440" x2="96" y2="472" stroke="#1B4332" stroke-width="3"/><line x1="800" y1="440" x2="800" y2="472" stroke="#1B4332" stroke-width="3"/><line x1="1504" y1="440" x2="1504" y2="472" stroke="#1B4332" stroke-width="3"/>
-<text x="800" y="469" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" letter-spacing="5" fill="#6E6A60" text-anchor="middle">| 5,200 M · −12°C · CLEAR |</text>
-<line x1="120" y1="456" x2="1480" y2="456" stroke="#1B4332" stroke-width="3"/>
-<text x="64" y="512" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1B4332" text-anchor="start" font-weight="400">WRONG — INTRUSIVE TICK-MARK INSIDE THE BAR</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#EFECE6"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#1B4332" text-anchor="start" font-weight="600">FIG 03.1 — BROADCAST INDEX BAR · ANATOMY — BROADCAST INDEX BAR · ANATOMY</text>
+<line x1="64" y1="72" x2="1536" y2="72" stroke="#1B4332" stroke-width="2"/>
+<rect x="64" y="278" width="1472" height="44" fill="#141414"/>
+<rect x="64" y="278" width="6" height="44" fill="#1B4332"/>
+<rect x="1530" y="278" width="6" height="44" fill="#1B4332"/>
+<text x="64" y="390" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="34" letter-spacing="3" fill="#141414" text-anchor="start" font-weight="700">ELEVATION.</text>
+<text x="64" y="160" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">2 PT  ·  TICK-MARKS FRAME THE TELEMETRY, NEVER THE WORDMARK</text>
+<text x="64" y="480" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">RULE — ONE BAR PER BROADCAST. TWO BARS IS A PATTERN, NOT A SYSTEM.</text>
+<text x="64" y="520" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">CLEAR FIELD — 1 INDEX-HEIGHT ABOVE AND BELOW</text>
 </svg>

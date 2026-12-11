@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
 <rect width="1600" height="700" fill="#EFECE6"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#1B4332">FIG 09.1 — CO-BRAND LOCKUP</text>
-<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
-<circle cx="115" cy="190" r="36" fill="none" stroke="#141414" stroke-width="4"/><circle cx="115" cy="190" r="23" fill="none" stroke="#141414" stroke-width="4"/><circle cx="115" cy="190" r="12" fill="none" stroke="#141414" stroke-width="4"/><circle cx="115" cy="190" r="4" fill="#1B4332"/>
-<text textLength="300" lengthAdjust="spacingAndGlyphs" x="200" y="222" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#141414" text-anchor="start" font-weight="700">ALTIPLAN</text>
-<text x="512" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" fill="#141414">®</text>
-<rect x="560" y="145" width="2" height="90" fill="#141414"/>
-<text x="561" y="270" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#6E6A60" text-anchor="middle" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
-<rect x="610" y="160" width="70" height="70" fill="none" stroke="#141414" stroke-width="2"/>
-<text x="700" y="215" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#141414" text-anchor="start" font-weight="700">PARTNER</text>
-<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">ALTIPLAN AT 1.2X · PARTNER AT 1.0X · ALTIPLAN FIRST, ALWAYS</text>
-<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">STACKED VARIANT — ALTIPLAN TOP</text>
-<circle cx="88" cy="430" r="24" fill="none" stroke="#141414" stroke-width="2"/><circle cx="88" cy="430" r="15" fill="none" stroke="#141414" stroke-width="2"/><circle cx="88" cy="430" r="8" fill="none" stroke="#141414" stroke-width="2"/><circle cx="88" cy="430" r="3" fill="#1B4332"/>
-<text x="150" y="446" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#141414" text-anchor="start" font-weight="700">ALTIPLAN</text>
-<line x1="64" y1="480" x2="500" y2="480" stroke="#141414" stroke-width="1"/>
-<rect x="64" y="510" width="48" height="48" fill="none" stroke="#141414" stroke-width="2"/>
-<text x="130" y="544" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#141414" text-anchor="start" font-weight="700">PARTNER</text>
-<text x="900" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#1B4332" text-anchor="start" font-weight="400">EQUAL SIZING — PROHIBITED</text>
-<circle cx="924" cy="430" r="24" fill="none" stroke="#141414" stroke-width="2"/><circle cx="924" cy="430" r="15" fill="none" stroke="#141414" stroke-width="2"/><circle cx="924" cy="430" r="8" fill="none" stroke="#141414" stroke-width="2"/><circle cx="924" cy="430" r="3" fill="#1B4332"/>
-<text x="980" y="446" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#141414" text-anchor="start" font-weight="700">ALTIPLAN</text>
-<rect x="1300" y="410" width="40" height="40" fill="none" stroke="#141414" stroke-width="2"/>
-<text x="1350" y="444" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#141414" text-anchor="start" font-weight="700">PARTNER</text>
-<line x1="880" y1="400" x2="1536" y2="580" stroke="#1B4332" stroke-width="4"/>
-<text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#1B4332" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
-<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 PORTAL-HEIGHT AROUND COMPOSITE</text>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#1B4332" text-anchor="start" font-weight="600">FIG 09.1 — CO-BRAND LOCKUP — CO-BRAND LOCKUP</text>
+<line x1="64" y1="72" x2="1536" y2="72" stroke="#1B4332" stroke-width="2"/>
+<rect x="64" y="110" width="724" height="420" fill="#EFECE6" stroke="#141414" stroke-width="2"/>
+<rect x="74" y="120" width="704" height="400" fill="none" stroke="#141414" stroke-width="1"/>
+<circle cx="214" cy="320" r="70" fill="none" stroke="#141414" stroke-width="3"/>
+<circle cx="214" cy="320" r="43.4" fill="none" stroke="#141414" stroke-width="2"/>
+<circle cx="214" cy="320" r="19.6" fill="none" stroke="#141414" stroke-width="2"/>
+<circle cx="214" cy="320" r="7" fill="#1B4332"/>
+<text x="324" y="320" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="56" letter-spacing="-1" fill="#141414" text-anchor="start" font-weight="800">ALTIPLAN</text>
+<text x="324" y="370" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="24" letter-spacing="2" fill="#141414" text-anchor="start" font-weight="400">× PARTNER</text>
+<text x="104" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">CORRECT — HORIZONTAL</text>
+<text x="104" y="490" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
+<rect x="812" y="110" width="724" height="420" fill="#EFECE6" stroke="#141414" stroke-width="2"/>
+<rect x="822" y="120" width="704" height="400" fill="none" stroke="#141414" stroke-width="1"/>
+<circle cx="962" cy="320" r="70" fill="none" stroke="#141414" stroke-width="3"/>
+<circle cx="962" cy="320" r="43.4" fill="none" stroke="#141414" stroke-width="2"/>
+<circle cx="962" cy="320" r="19.6" fill="none" stroke="#141414" stroke-width="2"/>
+<circle cx="962" cy="320" r="7" fill="#1B4332"/>
+<text x="1072" y="320" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="56" letter-spacing="-1" fill="#141414" text-anchor="start" font-weight="800">ALTIPLAN</text>
+<text x="1072" y="370" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="24" letter-spacing="2" fill="#141414" text-anchor="start" font-weight="400">× PARTNER</text>
+<text x="852" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="600">WRONG — STACKED / RE-SIZED</text>
+<text x="852" y="490" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#141414" text-anchor="start" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
+<line x1="842" y1="140" x2="1506" y2="500" stroke="#B3402E" stroke-width="5"/>
+<line x1="1506" y1="140" x2="842" y2="500" stroke="#B3402E" stroke-width="5"/>
 </svg>

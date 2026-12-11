@@ -54,7 +54,7 @@ PAGES = [
 CFG = {
     "title": "ALTIPLAN® Brand Identity Guidelines",
     "mantra": "ELEVATION.",
-    "version": "SYSTEM v1.0",
+    "version": "SYSTEM v1.4",
     "copyright": "2026 ALTIPLAN®. All geometry reserved.",
     "editBase": "https://github.com/logansolamanhermes/altiplan/edit/main/content/",
     "feedback": "https://github.com/logansolamanhermes/altiplan/issues/new?labels=feedback",
@@ -294,13 +294,16 @@ def render_page(slug, num, title, group, cfg, search_json):
         p_at = article.find("<p>", h1_end)
         if p_at != -1:
             article = article[:p_at] + '<p class="lede">' + article[p_at + 3:]
-    h1_text = _strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1))
+    # NOTE (11 Dec 2026): H1/TOC text comes out of md_to_html already entity-escaped
+    # (e.g. "&" -> "&amp;"), so unescape BEFORE _html.escape re-escapes it downstream,
+    # otherwise titles/crumbs render as "&amp;amp;" (double-escape bug found live 11 Dec 2026).
+    h1_text = _html.unescape(_strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1)))
     page_title = h1_text or meta.get("title", title)
 
     # TOC from h2/h3.
     toc_items = []
     for hm in re.finditer(r'<h([23]) id="([^"]+)">(.*?)</h[23]>', article, flags=re.S):
-        lvl, hid, inner = hm.group(1), hm.group(2), _strip_tags(hm.group(3))
+        lvl, hid, inner = hm.group(1), hm.group(2), _html.unescape(_strip_tags(hm.group(3)))
         toc_items.append(
             f'<li class="lvl{lvl}"><a href="#{hid}">{_html.escape(inner)}</a></li>'
         )
@@ -381,7 +384,7 @@ def render_page(slug, num, title, group, cfg, search_json):
 <link rel="stylesheet" href="assets/css/altiplan.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%23141414' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23141414' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%23141414' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%231B4332'/%3E%3C/svg%3E">
 </head>
-<body data-root="" data-page="{slug}" data-title="{_html.escape(title)}">
+<body class="layout-gallery" data-root="" data-page="{slug}" data-title="{_html.escape(title)}">
 <a class="skip" href="#article">Skip to content</a>
 
 <header class="masthead">
@@ -394,8 +397,7 @@ def render_page(slug, num, title, group, cfg, search_json):
   <div id="socials" style="display:flex;gap:2px">{soc_html}</div>
 </header>
 
-<div class="shell">
-  <aside class="sidebar" id="sidebar" aria-label="Guidelines navigation">
+  <nav class="gallery-strip sidebar" id="sidebar" aria-label="Guidelines navigation">
     <div id="navlist">{nav_html}</div>
     <div class="sys">
       <span class="syslabel">
@@ -407,8 +409,8 @@ def render_page(slug, num, title, group, cfg, search_json):
         <button data-set-theme="dark" aria-label="Dark volume" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1z"/></svg></button>
       </span>
     </div>
-  </aside>
-
+  </nav>
+<div class="shell gallery-shell">
   <main class="main">
     <div class="col">
       <div class="crumbs" id="crumbs">{crumbs}</div>
@@ -419,8 +421,11 @@ def render_page(slug, num, title, group, cfg, search_json):
       <div class="pagefoot" id="pagefoot">{foot}</div>
     </div>
 
-    <nav class="toc" id="toc" aria-label="On this page">
-      <div class="toclabel">On this page</div>
+
+  </main>
+</div>
+    <nav class="toc gallery-toc" id="toc" aria-label="On this page">
+      <div class="toclabel">Gallery index — on this page</div>
       <ol id="toclist">{toc_html}</ol>
       <div class="tocfoot" id="tocfoot">
         <a href="https://github.com/logansolamanhermes/altiplan/issues/new?labels=feedback" target="_blank" rel="noopener">Question? Give us feedback →</a>
@@ -428,8 +433,6 @@ def render_page(slug, num, title, group, cfg, search_json):
         <a href="https://github.com/logansolamanhermes/altiplan" target="_blank" rel="noopener">Repository ↗</a>
       </div>
     </nav>
-  </main>
-</div>
 
 <div class="searchwrap" id="searchwrap" data-open="false" role="dialog" aria-modal="true" aria-label="Search guidelines">
   <div class="searchbox">
